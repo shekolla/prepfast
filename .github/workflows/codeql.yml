@@ -32,7 +32,7 @@ jobs:
           queries: security-and-quality
 
       - name: Autobuild
-        uses: github/codeql-action/autobuild@7fd177fa680c9881b53cdab4d346d32574c9f7f4  # v3
+        uses: github/codeql-action/autobuild@915412ff23e8b7659517e607487dbeae018f2934  # v3
 
       - name: Perform CodeQL Analysis
         uses: github/codeql-action/analyze@7fd177fa680c9881b53cdab4d346d32574c9f7f4  # v3
